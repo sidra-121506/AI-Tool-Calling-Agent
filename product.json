@@ -1,0 +1,203 @@
+
+[
+  {
+    "id": 1,
+    "name": "HP Pavilion 15",
+    "brand": "HP",
+    "category": "Laptop",
+    "price": 145000,
+    "stock": 12,
+    "rating": 4.5,
+    "description": "15.6-inch laptop with Intel Core i5 processor, 8GB RAM and 512GB SSD."
+  },
+  {
+    "id": 2,
+    "name": "Dell Inspiron 15",
+    "brand": "Dell",
+    "category": "Laptop",
+    "price": 165000,
+    "stock": 8,
+    "rating": 4.6,
+    "description": "Laptop with Intel Core i7 processor, 16GB RAM and 512GB SSD."
+  },
+  {
+    "id": 3,
+    "name": "Lenovo ThinkPad E14",
+    "brand": "Lenovo",
+    "category": "Laptop",
+    "price": 135000,
+    "stock": 6,
+    "rating": 4.4,
+    "description": "Business laptop with Intel Core i5 processor and 16GB RAM."
+  },
+  {
+    "id": 4,
+    "name": "MacBook Air M3",
+    "brand": "Apple",
+    "category": "Laptop",
+    "price": 285000,
+    "stock": 5,
+    "rating": 4.9,
+    "description": "Apple laptop with M3 chip, 8GB unified memory and 256GB SSD."
+  },
+  {
+    "id": 5,
+    "name": "HP Wireless Mouse",
+    "brand": "HP",
+    "category": "Accessories",
+    "price": 2500,
+    "stock": 30,
+    "rating": 4.2,
+    "description": "Wireless optical mouse with ergonomic design."
+  },
+  {
+    "id": 6,
+    "name": "Logitech MX Master 3S",
+    "brand": "Logitech",
+    "category": "Accessories",
+    "price": 18000,
+    "stock": 10,
+    "rating": 4.8,
+    "description": "Advanced wireless mouse with customizable buttons."
+  },
+  {
+    "id": 7,
+    "name": "Samsung Galaxy S24",
+    "brand": "Samsung",
+    "category": "Mobile",
+    "price": 220000,
+    "stock": 7,
+    "rating": 4.7,
+    "description": "Smartphone with AMOLED display and advanced camera."
+  },
+  {
+    "id": 8,
+    "name": "iPhone 15",
+    "brand": "Apple",
+    "category": "Mobile",
+    "price": 250000,
+    "stock": 4,
+    "rating": 4.8,
+    "description": "Apple smartphone with A16 Bionic chip and dual camera."
+  },
+  {
+    "id": 9,
+    "name": "Redmi Note 13",
+    "brand": "Xiaomi",
+    "category": "Mobile",
+    "price": 55000,
+    "stock": 15,
+    "rating": 4.3,
+    "description": "Affordable smartphone with AMOLED display."
+  },
+  {
+    "id": 10,
+    "name": "Samsung Galaxy A15",
+    "brand": "Samsung",
+    "category": "Mobile",
+    "price": 48000,
+    "stock": 18,
+    "rating": 4.2,
+    "description": "Budget smartphone with Super AMOLED display."
+  },
+  {
+    "id": 11,
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "Headphones",
+    "price": 85000,
+    "stock": 6,
+    "rating": 4.9,
+    "description": "Wireless headphones with active noise cancellation."
+  },
+  {
+    "id": 12,
+    "name": "JBL Tune 510BT",
+    "brand": "JBL",
+    "category": "Headphones",
+    "price": 12000,
+    "stock": 20,
+    "rating": 4.4,
+    "description": "Wireless Bluetooth headphones with powerful bass."
+  },
+  {
+    "id": 13,
+    "name": "Samsung 43-inch Smart TV",
+    "brand": "Samsung",
+    "category": "Television",
+    "price": 115000,
+    "stock": 5,
+    "rating": 4.5,
+    "description": "43-inch Full HD smart television."
+  },
+  {
+    "id": 14,
+    "name": "TCL 50-inch 4K TV",
+    "brand": "TCL",
+    "category": "Television",
+    "price": 145000,
+    "stock": 4,
+    "rating": 4.6,
+    "description": "50-inch 4K UHD smart television."
+  },
+  {
+    "id": 15,
+    "name": "Canon EOS 1500D",
+    "brand": "Canon",
+    "category": "Camera",
+    "price": 125000,
+    "stock": 3,
+    "rating": 4.5,
+    "description": "DSLR camera with 24.1MP sensor."
+  },
+  {
+    "id": 16,
+    "name": "Nikon D3500",
+    "brand": "Nikon",
+    "category": "Camera",
+    "price": 135000,
+    "stock": 2,
+    "rating": 4.6,
+    "description": "DSLR camera suitable for photography beginners."
+  },
+  {
+    "id": 17,
+    "name": "Apple iPad 10th Gen",
+    "brand": "Apple",
+    "category": "Tablet",
+    "price": 125000,
+    "stock": 9,
+    "rating": 4.7,
+    "description": "Tablet with 10.9-inch display and A14 Bionic chip."
+  },
+  {
+    "id": 18,
+    "name": "Samsung Galaxy Tab S9",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "price": 195000,
+    "stock": 5,
+    "rating": 4.8,
+    "description": "Premium Android tablet with AMOLED display."
+  },
+  {
+    "id": 19,
+    "name": "Anker Power Bank",
+    "brand": "Anker",
+    "category": "Accessories",
+    "price": 8500,
+    "stock": 25,
+    "rating": 4.5,
+    "description": "20000mAh portable power bank with fast charging."
+  },
+  {
+    "id": 20,
+    "name": "Samsung 25W Charger",
+    "brand": "Samsung",
+    "category": "Accessories",
+    "price": 4500,
+    "stock": 30,
+    "rating": 4.4,
+    "description": "25W fast charging adapter with USB-C support."
+  }
+]
